@@ -2,15 +2,15 @@
   "manifest_version": "0.2",
   "name": "gorgon-scout",
   "display_name": "Gorgon Scout",
-  "version": "1.0.38",
+  "version": "1.0.48",
   "description": "Run Gorgon Scout web-application penetration-test scans from Claude.",
-  "long_description": "Connects Claude Desktop to a locally installed copy of Gorgon Scout, a Windows web-application penetration-testing tool. Ask Claude in plain language to scan a web app or API you are authorised to test; it manages target profiles, runs the scan, streams progress and findings, and produces a Word report with optional AI analysis. Requires Gorgon Scout to be installed (download from https://gorgoncyber.com/scout-download.html). Every scan still requires you to confirm the in-scope hostname, and your account credentials are never sent to Claude.",
+  "long_description": "Connects Claude Desktop to a locally installed copy of Gorgon Scout, a Windows web-application penetration-testing tool. Ask Claude in plain language to scan a web app or API you are authorised to test; it manages target profiles, runs the scan, streams progress and findings, and produces a Word report with optional AI analysis. Requires Gorgon Scout to be installed (download from https://gorgoncyber.com/scout-download). Every scan still requires you to confirm the in-scope hostname, and your account credentials are never sent to Claude.",
   "author": {
     "name": "Gorgon Cyber",
     "url": "https://gorgoncyber.com/scout"
   },
   "homepage": "https://gorgoncyber.com/scout",
-  "documentation": "https://gorgoncyber.com/scout-claude.html",
+  "documentation": "https://gorgoncyber.com/scout-claude",
   "icon": "icon.png",
   "server": {
     "type": "binary",
@@ -34,6 +34,8 @@
     { "name": "scout_clear_auth_headers", "description": "Clear a profile's static auth headers." },
     { "name": "scout_set_server_override", "description": "Override the spec's server URL for a profile." },
     { "name": "scout_clear_server_override", "description": "Remove a profile's server URL override." },
+    { "name": "scout_set_imported_cookie", "description": "Use a session cookie the user copied from their own browser as a profile's auth (for CAPTCHA, MFA or SSO logins)." },
+    { "name": "scout_clear_imported_cookie", "description": "Remove a profile's imported session cookie and return to recorded-login auth." },
     { "name": "scout_record_target", "description": "AI-driven Chromium auto-record of a target URL: crawl discovery plus interactive auth collection into a profile (webapp default)." },
     { "name": "scout_answer_auth_classify", "description": "Answer a classify-auth-fields event: mark each captured login field reusable or one-time." },
     { "name": "scout_answer_auth_prompt", "description": "Answer an auth-prompt event: HTTP Basic credentials, magic link, or external-action-complete." },

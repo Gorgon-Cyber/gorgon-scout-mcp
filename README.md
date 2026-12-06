@@ -38,7 +38,7 @@ are never sent to the model.
 
 - **Windows 10 or 11 (x64).** This connector is Windows-only.
 - The **Gorgon Scout** desktop app installed. The installer registers this connector with
-  Claude Desktop for you. Download: https://gorgoncyber.com/scout-download.html
+  Claude Desktop for you. Download: https://gorgoncyber.com/scout-download
 - A **Gorgon Cyber account**: free 30-day trial (up to 2 targets), then USD 20/month.
 
 This is a **proprietary** connector to a commercial app. It is **not** a standalone
@@ -47,7 +47,7 @@ open-source MCP server.
 ## Install
 
 1. Download and run the Gorgon Scout installer:
-   https://gorgoncyber.com/scout-download.html
+   https://gorgoncyber.com/scout-download
    Leave the **Claude AI Integration** connector enabled. It is registered automatically.
 2. Launch Gorgon Scout once, sign in, and start your free trial.
 3. Fully restart Claude Desktop so it loads the connector.
@@ -58,19 +58,19 @@ Claude Desktop manually:
 https://storage.googleapis.com/gorgon-scout-downloads/gorgon-scout.mcpb
 (It still requires the Gorgon Scout app to be installed.)
 
-A step-by-step guide: https://gorgoncyber.com/scout-claude.html
+A step-by-step guide: https://gorgoncyber.com/scout-claude
 
 ## Tools
 
-22 tools across account/sign-in, profile management, spec import, AI auto-record,
+24 tools across account/sign-in, profile management, spec import, imported-cookie auth, AI auto-record,
 interactive auth handling, scan start/poll/cancel, and AI analysis. See
 [`manifest.json`](./manifest.json) for the full list and descriptions.
 
 ## Links
 
 - Overview: https://gorgoncyber.com/scout
-- Download: https://gorgoncyber.com/scout-download.html
-- Run from Claude (guide): https://gorgoncyber.com/scout-claude.html
+- Download: https://gorgoncyber.com/scout-download
+- Run from Claude (guide): https://gorgoncyber.com/scout-claude
 
 ---
 
